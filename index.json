@@ -1,0 +1,1303 @@
+{
+"updated": "2026-12-26T20:06:49",
+"files": {
+"kma/warning.json": {
+"tried": "2026-12-26T20:06:49",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T20:06:49"
+},
+"forest/fire.json": {
+"tried": "2026-12-26T19:04:37",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T19:04:37"
+},
+"air/alarm-2026.json": {
+"tried": "2026-12-26T19:59:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T19:59:12"
+},
+"air/stations.json": {
+"tried": "2026-12-26T10:17:38",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T10:17:38"
+},
+"air/now-all": {
+"tried": "2026-12-26T19:43:59",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T19:43:59"
+},
+"kasi/holidays-2026.json": {
+"tried": "2026-12-26T10:17:38",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T10:17:38"
+},
+"kasi/holidays-2027.json": {
+"tried": "2026-12-26T10:25:34",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T10:25:34"
+},
+"exim/ap01-20261216.json": {
+"tried": "2026-12-26T19:59:12",
+"ok": false
+},
+"exim/ap01-20261217.json": {
+"tried": "2026-12-26T19:59:12",
+"ok": false
+},
+"exim/ap01-20261218.json": {
+"tried": "2026-12-26T20:06:49",
+"ok": false
+},
+"exim/ap01-20261219.json": {
+"tried": "2026-12-26T20:06:49",
+"ok": false
+},
+"exim/ap01-20261220.json": {
+"tried": "2026-12-26T20:06:49",
+"ok": false
+},
+"exim/ap01-20261221.json": {
+"tried": "2026-12-26T20:06:49",
+"ok": false
+},
+"exim/ap01-20261222.json": {
+"tried": "2026-12-26T20:06:49",
+"ok": false
+},
+"exim/ap01-20261223.json": {
+"tried": "2026-12-26T20:06:49",
+"ok": false
+},
+"exim/ap01-20261224.json": {
+"tried": "2026-12-26T20:06:49",
+"ok": false
+},
+"air/forecast-2026-12-25.json": {
+"tried": "2026-12-26T20:06:49",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T20:06:49"
+},
+"tour/festival-11-20261225.json": {
+"tried": "2026-12-25T18:37:02",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-25T18:37:02"
+},
+"tour/festival-12-20261225.json": {
+"tried": "2026-12-25T18:53:38",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-25T18:53:38"
+},
+"tour/festival-26-20261225.json": {
+"tried": "2026-12-25T18:53:38",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-25T18:53:38"
+},
+"tour/festival-27-20261225.json": {
+"tried": "2026-12-25T18:37:02",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-25T18:37:02"
+},
+"tour/festival-28-20261225.json": {
+"tried": "2026-12-25T18:37:02",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-25T18:37:02"
+},
+"tour/festival-30-20261225.json": {
+"tried": "2026-12-25T18:37:02",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-25T18:37:02"
+},
+"tour/festival-31-20261225.json": {
+"tried": "2026-12-25T18:37:02",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-25T18:37:02"
+},
+"tour/festival-36-20261225.json": {
+"tried": "2026-12-25T23:33:50",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-25T23:33:50"
+},
+"tour/festival-41-20261225.json": {
+"tried": "2026-12-25T18:37:02",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-25T18:37:02"
+},
+"tour/festival-43-20261225.json": {
+"tried": "2026-12-25T18:37:02",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-25T18:37:02"
+},
+"tour/festival-44-20261225.json": {
+"tried": "2026-12-25T18:37:02",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-25T18:37:02"
+},
+"tour/festival-47-20261225.json": {
+"tried": "2026-12-25T18:37:02",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-25T18:37:02"
+},
+"tour/festival-48-20261225.json": {
+"tried": "2026-12-25T18:53:38",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-25T18:53:38"
+},
+"tour/festival-50-20261225.json": {
+"tried": "2026-12-25T23:33:50",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-25T23:33:50"
+},
+"tour/festival-51-20261225.json": {
+"tried": "2026-12-25T18:53:38",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-25T18:53:38"
+},
+"tour/festival-52-20261225.json": {
+"tried": "2026-12-25T18:37:02",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-25T18:37:02"
+},
+"kobis/daily-20261224.json": {
+"tried": "2026-12-25T00:05:06",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-25T00:05:06"
+},
+"exim/ap01-20261225.json": {
+"tried": "2026-12-26T20:06:49",
+"ok": false
+},
+"air/forecast-2026-12-26.json": {
+"tried": "2026-12-26T20:06:49",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T20:06:49"
+},
+"tour/festival-11-20261226.json": {
+"tried": "2026-12-26T18:49:07",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:49:07"
+},
+"tour/festival-12-20261226.json": {
+"tried": "2026-12-26T17:58:09",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T17:58:09"
+},
+"tour/festival-26-20261226.json": {
+"tried": "2026-12-26T17:58:09",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T17:58:09"
+},
+"tour/festival-27-20261226.json": {
+"tried": "2026-12-26T17:58:09",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T17:58:09"
+},
+"tour/festival-28-20261226.json": {
+"tried": "2026-12-26T17:58:09",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T17:58:09"
+},
+"tour/festival-30-20261226.json": {
+"tried": "2026-12-26T18:31:48",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:31:48"
+},
+"tour/festival-31-20261226.json": {
+"tried": "2026-12-26T18:49:07",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:49:07"
+},
+"tour/festival-36-20261226.json": {
+"tried": "2026-12-26T19:51:38",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T19:51:38"
+},
+"tour/festival-41-20261226.json": {
+"tried": "2026-12-26T18:49:07",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:49:07"
+},
+"kobis/daily-20261225.json": {
+"tried": "2026-12-26T00:04:11",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T00:04:11"
+},
+"exim/ap01-20261226.json": {
+"tried": "2026-12-26T20:06:49",
+"ok": false
+},
+"tour/festival-43-20261226.json": {
+"tried": "2026-12-26T18:49:07",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:49:07"
+},
+"tour/festival-44-20261226.json": {
+"tried": "2026-12-26T18:31:48",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:31:48"
+},
+"tour/festival-47-20261226.json": {
+"tried": "2026-12-26T18:31:48",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:31:48"
+},
+"tour/festival-48-20261226.json": {
+"tried": "2026-12-26T18:31:48",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:31:48"
+},
+"tour/festival-50-20261226.json": {
+"tried": "2026-12-26T19:51:38",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T19:51:38"
+},
+"tour/festival-51-20261226.json": {
+"tried": "2026-12-26T18:49:07",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:49:07"
+},
+"tour/festival-52-20261226.json": {
+"tried": "2026-12-26T18:56:55",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:56:55"
+},
+"kma/mid-land-11B00000-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-land-11C10000-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-land-11C20000-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-land-11D10000-202612260600.json": {
+"tried": "2026-12-26T09:31:12",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:31:12"
+},
+"kma/mid-land-11D20000-202612260600.json": {
+"tried": "2026-12-26T09:31:12",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:31:12"
+},
+"kma/mid-land-11F10000-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-land-11F20000-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-land-11G00000-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-land-11H10000-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-land-11H20000-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11A00101-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11B10101-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-ta-11B20101-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-ta-11B20102-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-ta-11B20201-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-ta-11B20203-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-ta-11B20301-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-ta-11B20302-202612260600.json": {
+"tried": "2026-12-26T09:31:12",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:31:12"
+},
+"kma/mid-ta-11B20305-202612260600.json": {
+"tried": "2026-12-26T09:31:12",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:31:12"
+},
+"kma/mid-ta-11B20401-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-ta-11B20403-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-ta-11B20502-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-ta-11B20503-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11B20601-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11B20602-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-ta-11B20604-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11B20605-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11B20606-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11B20612-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-ta-11B20701-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11B20703-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11C10101-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-ta-11C10201-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-ta-11C10301-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-ta-11C20101-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-ta-11C20104-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-ta-11C20201-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-ta-11C20301-202612260600.json": {
+"tried": "2026-12-26T09:31:12",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:31:12"
+},
+"kma/mid-ta-11C20401-202612260600.json": {
+"tried": "2026-12-26T09:21:54",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:21:54"
+},
+"kma/mid-ta-11C20402-202612260600.json": {
+"tried": "2026-12-26T09:31:12",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:31:12"
+},
+"kma/mid-ta-11C20404-202612260600.json": {
+"tried": "2026-12-26T09:31:12",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:31:12"
+},
+"kma/mid-ta-11C20602-202612260600.json": {
+"tried": "2026-12-26T09:31:12",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:31:12"
+},
+"kma/mid-ta-11D10101-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11D10301-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11D10302-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11D10401-202612260600.json": {
+"tried": "2026-12-26T09:14:03",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:14:03"
+},
+"kma/mid-ta-11D10501-202612260600.json": {
+"tried": "2026-12-26T09:14:03",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:14:03"
+},
+"kma/mid-ta-11D20301-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11D20401-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11D20501-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11D20601-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11D20602-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11E00101-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11F10201-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11F10202-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11F10203-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11F10401-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11F20301-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11F20401-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11F20405-202612260600.json": {
+"tried": "2026-12-26T09:14:03",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:14:03"
+},
+"kma/mid-ta-11F20501-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11F20503-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11G00201-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11G00401-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11H10101-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11H10201-202612260600.json": {
+"tried": "2026-12-26T09:14:03",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:14:03"
+},
+"kma/mid-ta-11H10202-202612260600.json": {
+"tried": "2026-12-26T09:14:03",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:14:03"
+},
+"kma/mid-ta-11H10302-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11H10401-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11H10501-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11H10602-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11H10701-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11H20101-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11H20102-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11H20201-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11H20301-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11H20304-202612260600.json": {
+"tried": "2026-12-26T09:14:03",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:14:03"
+},
+"kma/mid-ta-11H20401-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11H20403-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11H20502-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-11H20701-202612260600.json": {
+"tried": "2026-12-26T09:04:59",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:04:59"
+},
+"kma/mid-ta-21F10501-202612260600.json": {
+"tried": "2026-12-26T09:14:03",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:14:03"
+},
+"kma/mid-ta-21F20801-202612260600.json": {
+"tried": "2026-12-26T09:31:12",
+"ok": true,
+"empty": true,
+"fetched": "2026-12-26T09:31:12"
+},
+"kma/mid-land-11B00000-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-land-11C10000-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-land-11C20000-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-land-11D10000-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-land-11D20000-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-land-11F10000-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-land-11F20000-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-land-11G00000-202612261800.json": {
+"tried": "2026-12-26T18:31:48",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:31:48"
+},
+"kma/mid-land-11H10000-202612261800.json": {
+"tried": "2026-12-26T18:31:48",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:31:48"
+},
+"kma/mid-land-11H20000-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11A00101-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11B10101-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11B20101-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11B20102-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11B20201-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11B20203-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11B20301-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11B20302-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11B20305-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11B20401-202612261800.json": {
+"tried": "2026-12-26T18:31:48",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:31:48"
+},
+"kma/mid-ta-11B20403-202612261800.json": {
+"tried": "2026-12-26T18:31:48",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:31:48"
+},
+"kma/mid-ta-11B20502-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11B20503-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11B20601-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11B20602-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11B20604-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11B20605-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11B20606-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11B20612-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11B20701-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11B20703-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11C10101-202612261800.json": {
+"tried": "2026-12-26T18:31:48",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:31:48"
+},
+"kma/mid-ta-11C10201-202612261800.json": {
+"tried": "2026-12-26T18:31:48",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:31:48"
+},
+"kma/mid-ta-11C10301-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11C20101-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11C20104-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11C20201-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11C20301-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11C20401-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11C20402-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11C20404-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11C20602-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11D10101-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11D10301-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11D10302-202612261800.json": {
+"tried": "2026-12-26T18:31:48",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:31:48"
+},
+"kma/mid-ta-11D10401-202612261800.json": {
+"tried": "2026-12-26T18:31:48",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:31:48"
+},
+"kma/mid-ta-11D10501-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11D20301-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11D20401-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11D20501-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11D20601-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11D20602-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11E00101-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11F10201-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11F10202-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11F10203-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11F10401-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11F20301-202612261800.json": {
+"tried": "2026-12-26T18:31:48",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:31:48"
+},
+"kma/mid-ta-11F20401-202612261800.json": {
+"tried": "2026-12-26T18:31:48",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:31:48"
+},
+"kma/mid-ta-11F20405-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11F20501-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11F20503-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11G00201-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11G00401-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11H10101-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11H10201-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11H10202-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11H10302-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11H10401-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11H10501-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11H10602-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11H10701-202612261800.json": {
+"tried": "2026-12-26T18:31:48",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:31:48"
+},
+"kma/mid-ta-11H20101-202612261800.json": {
+"tried": "2026-12-26T18:31:48",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:31:48"
+},
+"kma/mid-ta-11H20102-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11H20201-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11H20301-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11H20304-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11H20401-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11H20403-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11H20502-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-11H20701-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-21F10501-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+},
+"kma/mid-ta-21F20801-202612261800.json": {
+"tried": "2026-12-26T18:21:12",
+"ok": true,
+"empty": false,
+"fetched": "2026-12-26T18:21:12"
+}
+}
+}
